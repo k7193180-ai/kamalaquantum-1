@@ -1,0 +1,44 @@
+[
+  {
+    "module": "code-comparison",
+    "pauli": "Y",
+    "probability": 0.1,
+    "rows": [
+      {
+        "code": "shor",
+        "physical_qubits": 9,
+        "success_rate": 1.0,
+        "fidelity_after": 1.0
+      }
+    ],
+    "timestamp": "2026-12-18T02:47:48+00:00"
+  },
+  {
+    "module": "ml-decoder",
+    "model_accuracy": 0.0,
+    "traditional_accuracy": 1.0,
+    "train_patterns": 18,
+    "test_patterns": 9,
+    "timestamp": "2026-12-18T02:48:43+00:00"
+  },
+  {
+    "module": "combined-noise",
+    "code": "phase-flip",
+    "probability": 0.1,
+    "success_rate": 0.9666666666666667,
+    "fidelity_before": 0.9666666666666667,
+    "fidelity_after": 0.9666666666666667,
+    "timestamp": "2026-12-18T02:48:45+00:00"
+  },
+  {
+    "module": "performance",
+    "code": "phase-flip",
+    "pauli": "Z",
+    "probability": 0.1,
+    "uncorrected_success": 0.9666666666666667,
+    "corrected_success": 1.0,
+    "fidelity_before": 0.9666666666666667,
+    "fidelity_after": 1.0,
+    "timestamp": "2026-12-18T02:50:11+00:00"
+  }
+]
